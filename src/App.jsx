@@ -76,7 +76,7 @@ const services = [
 
 function ServiceCards({ compact = false }) {
   return <div className={`service-grid${compact ? ' service-grid-compact' : ''}`}>{services.map((item) => (
-    <article className="service-card" key={item.number}>
+    <article className="service-card animate-in" key={item.number}>
       <div className="service-card-top"><span>{item.number}</span><span className="service-sun"><BrandMark small /></span></div>
       <div><h3>{item.title}</h3><p>{item.text}</p></div>
       <div className="service-card-bottom"><span>{item.note}</span><Arrow /></div>
@@ -102,19 +102,19 @@ function Home() {
       </section>
 
       <section className="welcome section-pad page-width">
-        <div className="welcome-art"><div className="welcome-image"/><div className="welcome-caption"><BrandMark small /><span>Un espace de douceur<br />pour se retrouver.</span></div><span className="image-index">H · 01</span></div>
-        <div className="welcome-copy"><span className="eyebrow">BIENVENUE CHEZ HÉLIODORE</span><h2>Déposer le quotidien.<br /><em>Retrouver l’essentiel.</em></h2><p>Dans un monde qui va vite, Héliodore vous invite à faire une pause. Un espace pensé comme un cocon, où chaque geste accompagne un retour au calme et à vos sensations.</p><p>Une approche attentive, douce et personnalisée — parce que chaque corps, chaque jour, est différent.</p><Link className="text-link" to="/a-propos">Découvrir mon approche <Arrow /></Link></div>
+        <div className="welcome-art animate-in"><div className="welcome-image"/><div className="welcome-caption"><BrandMark small /><span>Un espace de douceur<br />pour se retrouver.</span></div><span className="image-index">H · 01</span></div>
+        <div className="welcome-copy animate-in"><span className="eyebrow">BIENVENUE CHEZ HÉLIODORE</span><h2>Déposer le quotidien.<br /><em>Retrouver l’essentiel.</em></h2><p>Dans un monde qui va vite, Héliodore vous invite à faire une pause. Un espace pensé comme un cocon, où chaque geste accompagne un retour au calme et à vos sensations.</p><p>Une approche attentive, douce et personnalisée — parce que chaque corps, chaque jour, est différent.</p><Link className="text-link" to="/a-propos">Découvrir mon approche <Arrow /></Link></div>
       </section>
 
       <section className="offer-section section-pad">
-        <div className="page-width"><div className="offer-heading"><SectionIntro eyebrow="LES PRESTATIONS" title={<>Des gestes justes,<br /><em>un mieux-être durable.</em></>} text="Des instants de soin pensés pour vous, selon vos besoins et vos envies."/><Link className="text-link offer-more" to="/prestations">Voir toutes les prestations <Arrow /></Link></div><ServiceCards compact /></div>
+        <div className="page-width"><div className="offer-heading animate-in"><SectionIntro eyebrow="LES PRESTATIONS" title={<>Des gestes justes,<br /><em>un mieux-être durable.</em></>} text="Des instants de soin pensés pour vous, selon vos besoins et vos envies."/><Link className="text-link offer-more" to="/prestations">Voir toutes les prestations <Arrow /></Link></div><ServiceCards compact /></div>
       </section>
 
-      <section className="quote-band"><div className="quote-decoration"><BrandMark /></div><span className="eyebrow eyebrow-gold">L’INTENTION HÉLIODORE</span><blockquote>« S’accorder une pause,<br />c’est déjà <em>prendre soin de soi.</em> »</blockquote><span className="quote-rule"/><p>Un toucher à l’écoute. Un espace où l’on peut simplement être.</p></section>
+      <section className="quote-band"><div className="quote-decoration animate-in"><BrandMark /></div><span className="eyebrow eyebrow-gold animate-in">L’INTENTION HÉLIODORE</span><blockquote className="animate-in">« S’accorder une pause,<br />c’est déjà <em>prendre soin de soi.</em> »</blockquote><span className="quote-rule"/><p>Un toucher à l’écoute. Un espace où l’on peut simplement être.</p></section>
 
       <section className="journal-section section-pad page-width">
-        <div className="journal-heading"><SectionIntro eyebrow="LE CARNET HÉLIODORE" title={<>Des nouvelles, des <em>inspirations.</em></>} text="Retrouvez les coulisses et les petits instants de douceur sur Instagram."/><a className="text-link" href={INSTAGRAM} target="_blank" rel="noreferrer">@heliodore_massage <Arrow diagonal /></a></div>
-        <div className="journal-feature">
+        <div className="journal-heading animate-in"><SectionIntro eyebrow="LE CARNET HÉLIODORE" title={<>Des nouvelles, des <em>inspirations.</em></>} text="Retrouvez les coulisses et les petits instants de douceur sur Instagram."/><a className="text-link" href={INSTAGRAM} target="_blank" rel="noreferrer">@heliodore_massage <Arrow diagonal /></a></div>
+        <div className="journal-feature animate-in">
           <div className="journal-photo"><div className="journal-photo-inner"/><div className="journal-stamp"><BrandMark small /><span>Héliodore<br />Massage</span></div></div>
           <div className="journal-copy"><span className="eyebrow">UN INSTANT POUR SOI</span><h3>La douceur se cultive,<br /><em>un geste après l’autre.</em></h3><p>Les gestes, les rituels et les inspirations qui font l’univers Héliodore — à retrouver au fil des jours sur Instagram.</p><a className="button button-dark" href={INSTAGRAM} target="_blank" rel="noreferrer">Suivre sur Instagram <Arrow diagonal /></a></div>
         </div>
@@ -127,14 +127,14 @@ function Home() {
 }
 
 function PageHero({ eyebrow, title, lead, image = true }) {
-  return <section className={`page-hero${image ? ' page-hero-image' : ''}`}><div className="page-width page-hero-content"><span className="eyebrow eyebrow-gold"><span className="eyebrow-line" />{eyebrow}</span><h1>{title}</h1>{lead && <p>{lead}</p>}</div>{image && <div className="page-hero-shade" />}</section>;
+  return <section className={`page-hero${image ? ' page-hero-image' : ''}`}><div className="page-width page-hero-content animate-in"><span className="eyebrow eyebrow-gold"><span className="eyebrow-line" />{eyebrow}</span><h1>{title}</h1>{lead && <p>{lead}</p>}</div>{image && <div className="page-hero-shade" />}</section>;
 }
 
 function About() {
   return <main className="inner-page">
     <PageHero eyebrow="L’UNIVERS HÉLIODORE" title={<>L’art de prendre<br /><em>le temps.</em></>} lead="Une invitation à ralentir, à écouter son corps et à retrouver un peu d’espace pour soi." />
-    <section className="about-story section-pad page-width"><div className="about-image-wrap"><div className="about-image"/><span className="image-index">UN ESPACE POUR VOUS</span></div><div className="about-story-copy"><span className="eyebrow">MA PHILOSOPHIE</span><h2>La présence avant<br /><em>la performance.</em></h2><p>Héliodore est né d’une conviction simple : le bien-être commence quand on s’autorise à s’arrêter. Ici, pas d’injonction à faire, ni à être. Seulement un accueil attentif et un moment pensé autour de vous.</p><p>Chaque séance commence par un échange pour comprendre vos envies. Le soin s’adapte ensuite à votre rythme, dans un cadre doux et apaisant.</p><div className="signature"><span>Avec douceur,</span><strong>Héliodore</strong></div></div></section>
-    <section className="values-band"><div className="page-width values-inner"><SectionIntro eyebrow="LES VALEURS DU SOIN" title={<>Une attention portée<br /><em>à chaque détail.</em></>} /><div className="values-list"><div><span>01</span><h3>Écoute</h3><p>Accueillir vos besoins et vos limites avec attention.</p></div><div><span>02</span><h3>Douceur</h3><p>Créer un cadre apaisant, propice au lâcher-prise.</p></div><div><span>03</span><h3>Sur mesure</h3><p>Faire de chaque rendez-vous un moment qui vous ressemble.</p></div></div></div></section>
+    <section className="about-story section-pad page-width"><div className="about-image-wrap animate-in"><div className="about-image"/><span className="image-index">UN ESPACE POUR VOUS</span></div><div className="about-story-copy animate-in"><span className="eyebrow">MA PHILOSOPHIE</span><h2>La présence avant<br /><em>la performance.</em></h2><p>Héliodore est né d’une conviction simple : le bien-être commence quand on s’autorise à s’arrêter. Ici, pas d’injonction à faire, ni à être. Seulement un accueil attentif et un moment pensé autour de vous.</p><p>Chaque séance commence par un échange pour comprendre vos envies. Le soin s’adapte ensuite à votre rythme, dans un cadre doux et apaisant.</p><div className="signature"><span>Avec douceur,</span><strong>Héliodore</strong></div></div></section>
+    <section className="values-band"><div className="page-width values-inner"><SectionIntro eyebrow="LES VALEURS DU SOIN" title={<>Une attention portée<br /><em>à chaque détail.</em></>} /><div className="values-list"><div className="animate-in"><span>01</span><h3>Écoute</h3><p>Accueillir vos besoins et vos limites avec attention.</p></div><div className="animate-in"><span>02</span><h3>Douceur</h3><p>Créer un cadre apaisant, propice au lâcher-prise.</p></div><div className="animate-in"><span>03</span><h3>Sur mesure</h3><p>Faire de chaque rendez-vous un moment qui vous ressemble.</p></div></div></div></section>
     <ContactBanner />
   </main>;
 }
@@ -165,10 +165,10 @@ function Contact() {
 
   return <main className="inner-page">
     <PageHero eyebrow="PRENONS CONTACT" title={<>Et si l’on<br /><em>se retrouvait ?</em></>} lead="Une question, une envie de rendez-vous ou un besoin particulier ? Écrivez-moi, je vous répondrai avec plaisir." image={false} />
-    <section className="contact-section section-pad page-width"><div className="contact-details"><span className="eyebrow">JE SUIS À VOTRE ÉCOUTE</span><h2>Un premier mot<br /><em>pour commencer.</em></h2><p>Expliquez-moi ce que vous recherchez. Nous prendrons le temps de trouver ensemble le moment et le soin qui vous conviennent.</p><a className="contact-instagram" href={INSTAGRAM} target="_blank" rel="noreferrer"><span className="instagram-icon">◎</span><span><small>RETROUVEZ-MOI SUR INSTAGRAM</small><strong>@heliodore_massage</strong></span><Arrow diagonal /></a><div className="contact-mini-note"><BrandMark small /><span>Je vous répondrai dès que possible.</span></div></div>
-      <form className="contact-form" onSubmit={submit}><div className="form-heading"><h3>Votre demande</h3><span>Les champs marqués * sont obligatoires.</span></div><div className="form-row"><label>Votre nom *<input name="name" value={form.name} onChange={update} required placeholder="Prénom et nom" autoComplete="name" /></label><label>Votre e-mail *<input name="email" type="email" value={form.email} onChange={update} required placeholder="vous@exemple.fr" autoComplete="email" /></label></div><div className="form-row"><label>Téléphone<input name="phone" type="tel" value={form.phone} onChange={update} placeholder="06 00 00 00 00" autoComplete="tel" /></label><label>Votre demande *<select name="type" value={form.type} onChange={update}><option>Prise de rendez-vous</option><option>Demande de devis</option><option>Une question</option></select></label></div><label>Votre message *<textarea name="message" value={form.message} onChange={update} required rows="5" placeholder="Parlez-moi de vos envies, vos disponibilités…" /></label><button className="button button-dark form-submit" type="submit">Préparer mon message <Arrow /></button>{status && <p className="form-status" role="status">{status} <a href={INSTAGRAM} target="_blank" rel="noreferrer">Ouvrir Instagram <Arrow diagonal /></a></p>}<p className="form-privacy">En envoyant ce formulaire, les informations sont utilisées uniquement pour préparer votre prise de contact. Elles ne sont pas enregistrées sur ce site.</p></form>
+    <section className="contact-section section-pad page-width"><div className="contact-details animate-in"><span className="eyebrow">JE SUIS À VOTRE ÉCOUTE</span><h2>Un premier mot<br /><em>pour commencer.</em></h2><p>Expliquez-moi ce que vous recherchez. Nous prendrons le temps de trouver ensemble le moment et le soin qui vous conviennent.</p><a className="contact-instagram" href={INSTAGRAM} target="_blank" rel="noreferrer"><span className="instagram-icon">◎</span><span><small>RETROUVEZ-MOI SUR INSTAGRAM</small><strong>@heliodore_massage</strong></span><Arrow diagonal /></a><div className="contact-mini-note"><BrandMark small /><span>Je vous répondrai dès que possible.</span></div></div>
+      <form className="contact-form animate-in" onSubmit={submit}><div className="form-heading"><h3>Votre demande</h3><span>Les champs marqués * sont obligatoires.</span></div><div className="form-row"><label>Votre nom *<input name="name" value={form.name} onChange={update} required placeholder="Prénom et nom" autoComplete="name" /></label><label>Votre e-mail *<input name="email" type="email" value={form.email} onChange={update} required placeholder="vous@exemple.fr" autoComplete="email" /></label></div><div className="form-row"><label>Téléphone<input name="phone" type="tel" value={form.phone} onChange={update} placeholder="06 00 00 00 00" autoComplete="tel" /></label><label>Votre demande *<select name="type" value={form.type} onChange={update}><option>Prise de rendez-vous</option><option>Demande de devis</option><option>Une question</option></select></label></div><label>Votre message *<textarea name="message" value={form.message} onChange={update} required rows="5" placeholder="Parlez-moi de vos envies, vos disponibilités…" /></label><button className="button button-dark form-submit" type="submit">Préparer mon message <Arrow /></button>{status && <p className="form-status" role="status">{status} <a href={INSTAGRAM} target="_blank" rel="noreferrer">Ouvrir Instagram <Arrow diagonal /></a></p>}<p className="form-privacy">En envoyant ce formulaire, les informations sont utilisées uniquement pour préparer votre prise de contact. Elles ne sont pas enregistrées sur ce site.</p></form>
     </section>
-    <section className="contact-bottom"><span className="eyebrow eyebrow-gold">HÉLIODORE MASSAGE</span><p>Un temps pour soi.<br /><em>Une douceur à emporter.</em></p></section>
+    <section className="contact-bottom"><span className="eyebrow eyebrow-gold animate-in">HÉLIODORE MASSAGE</span><p>Un temps pour soi.<br /><em>Une douceur à emporter.</em></p></section>
   </main>;
 }
 
@@ -183,5 +183,25 @@ function NotFound() {
 export default function App() {
   const location = useLocation();
   useEffect(() => { window.scrollTo({ top: 0, behavior: 'smooth' }); }, [location.pathname]);
+  useEffect(() => {
+    const elements = document.querySelectorAll('.animate-in');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+      elements.forEach((element) => element.classList.add('is-visible'));
+      return undefined;
+    }
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+    elements.forEach((element, index) => {
+      element.style.setProperty('--animate-delay', `${(index % 4) * 85}ms`);
+      observer.observe(element);
+    });
+    return () => observer.disconnect();
+  }, [location.pathname]);
   return <><Header /><Routes><Route path="/" element={<Home />} /><Route path="/a-propos" element={<About />} /><Route path="/prestations" element={<Services />} /><Route path="/contact" element={<Contact />} /><Route path="*" element={<NotFound />} /></Routes><Footer /></>;
 }
