@@ -109,7 +109,7 @@ function Home() {
         <div className="page-width"><div className="offer-heading animate-in"><SectionIntro eyebrow="LES PRESTATIONS" title={<>Des gestes justes,<br /><em>un mieux-être durable.</em></>} text="Des instants de soin pensés pour vous, selon vos besoins et vos envies."/><Link className="text-link offer-more" to="/prestations">Voir toutes les prestations <Arrow /></Link></div><ServiceCards compact /></div>
       </section>
 
-      <section className="quote-band"><div className="quote-decoration animate-in"><BrandMark /></div><span className="eyebrow eyebrow-gold animate-in">L’INTENTION HÉLIODORE</span><blockquote className="animate-in">« S’accorder une pause,<br />c’est déjà <em>prendre soin de soi.</em> »</blockquote><span className="quote-rule"/><p>Un toucher à l’écoute. Un espace où l’on peut simplement être.</p></section>
+      <section className="quote-band"><div className="quote-decoration"><img src="/images/logo-cyrielle-gold.png" alt="" /></div><span className="eyebrow eyebrow-gold animate-in">L’INTENTION HÉLIODORE</span><blockquote className="animate-in">« S’accorder une pause,<br />c’est déjà <em>prendre soin de soi.</em> »</blockquote><span className="quote-rule"/><p>Un toucher à l’écoute. Un espace où l’on peut simplement être.</p></section>
 
       <section className="journal-section section-pad page-width">
         <div className="journal-heading animate-in"><SectionIntro eyebrow="LE CARNET HÉLIODORE" title={<>Des nouvelles, des <em>inspirations.</em></>} text="Retrouvez les coulisses et les petits instants de douceur sur Instagram."/><a className="text-link" href={INSTAGRAM} target="_blank" rel="noreferrer">@heliodore_massage <Arrow diagonal /></a></div>
@@ -172,7 +172,7 @@ function Contact() {
 }
 
 function ContactBanner() {
-  return <section className="contact-banner"><div className="page-width contact-banner-inner"><div><span className="eyebrow eyebrow-gold">LE PROCHAIN PAS VOUS APPARTIENT</span><h2>Offrez-vous<br /><em>une vraie pause.</em></h2></div><div className="contact-banner-right"><p>Une envie, une question ?<br />Je serais ravie d’en parler avec vous.</p><ButtonLink to="/contact" light>Me contacter</ButtonLink></div><BrandMark /></div></section>;
+  return <section className="contact-banner"><div className="page-width contact-banner-inner"><div><span className="eyebrow eyebrow-gold">LE PROCHAIN PAS VOUS APPARTIENT</span><h2>Offrez-vous<br /><em>une vraie pause.</em></h2></div><div className="contact-banner-right"><p>Une envie, une question ?<br />Je serais ravie d’en parler avec vous.</p><ButtonLink to="/contact" light>Me contacter</ButtonLink></div><img className="contact-banner-watermark" src="/images/logo-cyrielle-gold.png" alt="" /></div></section>;
 }
 
 function NotFound() {
