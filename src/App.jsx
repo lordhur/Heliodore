@@ -109,6 +109,11 @@ function Home() {
         <div className="page-width"><div className="offer-heading animate-in"><SectionIntro eyebrow="LES PRESTATIONS" title={<>Des gestes justes,<br /><em>un mieux-être durable.</em></>} text="Des instants de soin pensés pour vous, selon vos besoins et vos envies."/><Link className="text-link offer-more" to="/prestations">Voir toutes les prestations <Arrow /></Link></div><ServiceCards compact /></div>
       </section>
 
+      <section className="session-feature section-pad page-width">
+        <div className="session-photo animate-in"><img src="/images/massage-session.webp" alt="Une séance de massage du dos dans un espace de soin." loading="lazy" /><div className="session-photo-label"><BrandMark small /><span>UN GESTE À L’ÉCOUTE</span></div></div>
+        <div className="session-copy animate-in"><span className="eyebrow">UNE PAUSE QUI VOUS RESSEMBLE</span><h2>Écouter le corps,<br /><em>geste après geste.</em></h2><p>Chaque séance est un temps de présence et d’attention. Les gestes s’adaptent à vos besoins du moment, pour vous offrir une parenthèse de détente tout en douceur.</p><Link className="text-link" to="/prestations">Découvrir les massages <Arrow /></Link></div>
+      </section>
+
       <section className="quote-band"><div className="quote-decoration"><img src="/images/logo-cyrielle-gold.png" alt="" /></div><span className="eyebrow eyebrow-gold animate-in">L’INTENTION HÉLIODORE</span><blockquote className="animate-in">« S’accorder une pause,<br />c’est déjà <em>prendre soin de soi.</em> »</blockquote><span className="quote-rule"/><p>Un toucher à l’écoute. Un espace où l’on peut simplement être.</p></section>
 
       <section className="journal-section section-pad page-width">
