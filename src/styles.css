@@ -44,5 +44,9 @@
 .button:focus-visible,.nav-cta:focus-visible,.main-nav>a:not(.nav-cta):focus-visible{outline:2px solid #fff;outline-offset:3px;box-shadow:0 0 18px 5px rgba(255,255,255,.5)}
 .service-card{transition:transform .55s cubic-bezier(.2,.75,.22,1),box-shadow .55s cubic-bezier(.2,.75,.22,1)}
 .service-card:hover,.service-card.animate-in.is-visible:hover{transform:translateY(-6px) scale(1.025);box-shadow:0 20px 38px rgba(32,47,61,.14)}
+.service-card.animate-in{transition:opacity .55s ease,transform .32s cubic-bezier(.2,.75,.22,1),box-shadow .32s ease}
+.service-card.animate-in.is-visible{transition-delay:0ms}
+.main-nav>a:not(.nav-cta){transition:background .22s,border-color .22s,color .22s,transform .22s,box-shadow .3s ease}
+.main-nav>a:not(.nav-cta):hover{box-shadow:0 0 0 1px rgba(255,255,255,.92),0 0 17px 5px rgba(255,255,255,.52),0 0 36px 11px rgba(255,255,255,.22)}
 @media(max-width:700px){.service-card:hover,.service-card.animate-in.is-visible:hover{transform:translateY(-2px) scale(1.01)}}
 @media(prefers-reduced-motion:reduce){.button,.nav-cta,.service-card{transition:none}}
