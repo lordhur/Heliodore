@@ -28,7 +28,7 @@ function Header() {
     <header className="site-header">
       <div className="header-inner">
         <Link to="/" className="brand" onClick={closeMenu} aria-label="Héliodore Massage, accueil">
-          <BrandMark />
+          <img className="brand-logo-image" src="/images/logo-cyrielle-gold.png" alt="" />
           <span className="brand-copy"><strong>HÉLIODORE</strong><small>MASSAGE & BIEN-ÊTRE</small></span>
         </Link>
         <button className={`menu-toggle${open ? ' is-open' : ''}`} aria-label={open ? 'Fermer le menu' : 'Ouvrir le menu'} aria-expanded={open} onClick={() => setOpen(!open)}>
@@ -50,7 +50,7 @@ function Footer() {
   return (
     <footer className="site-footer">
       <div className="footer-main">
-        <Link to="/" className="brand footer-brand"><BrandMark /><span className="brand-copy"><strong>HÉLIODORE</strong><small>MASSAGE & BIEN-ÊTRE</small></span></Link>
+        <Link to="/" className="brand footer-brand"><img className="brand-logo-image" src="/images/logo-cyrielle-gold.png" alt="" /><span className="brand-copy"><strong>HÉLIODORE</strong><small>MASSAGE & BIEN-ÊTRE</small></span></Link>
         <p>Le luxe de ralentir,<br />le temps de se retrouver.</p>
         <div className="footer-links"><Link to="/a-propos">À propos</Link><Link to="/prestations">Prestations</Link><Link to="/contact">Contact</Link><a href={INSTAGRAM} target="_blank" rel="noreferrer">Instagram <Arrow diagonal /></a></div>
       </div>

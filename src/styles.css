@@ -50,3 +50,8 @@
 .main-nav>a:not(.nav-cta):hover{box-shadow:0 0 0 1px rgba(255,255,255,.92),0 0 17px 5px rgba(255,255,255,.52),0 0 36px 11px rgba(255,255,255,.22)}
 @media(max-width:700px){.service-card:hover,.service-card.animate-in.is-visible:hover{transform:translateY(-2px) scale(1.01)}}
 @media(prefers-reduced-motion:reduce){.button,.nav-cta,.service-card{transition:none}}
+
+.brand-logo-image{display:block;flex:none;width:54px;height:36px;object-fit:contain;filter:drop-shadow(0 1px 0 rgba(255,238,181,.55)) drop-shadow(0 3px 3px rgba(0,0,0,.4)) drop-shadow(0 0 7px rgba(212,175,95,.16));transition:filter .35s ease,transform .35s ease}
+.brand:hover .brand-logo-image{transform:translateY(-1px);filter:brightness(1.12) drop-shadow(0 1px 0 rgba(255,246,206,.8)) drop-shadow(0 5px 6px rgba(0,0,0,.45)) drop-shadow(0 0 12px rgba(226,192,115,.3))}
+@media(max-width:700px){.brand-logo-image{width:46px;height:32px}}
+@media(prefers-reduced-motion:reduce){.brand-logo-image{transition:none}}
