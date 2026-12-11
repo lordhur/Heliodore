@@ -38,8 +38,7 @@ function Header() {
           <NavLink to="/" end onClick={closeMenu}>Accueil</NavLink>
           <NavLink to="/a-propos" onClick={closeMenu}>À propos</NavLink>
           <NavLink to="/prestations" onClick={closeMenu}>Prestations</NavLink>
-          <NavLink to="/contact" onClick={closeMenu}>Contact</NavLink>
-          <Link className="nav-cta" to="/contact" onClick={closeMenu}>Prendre rendez-vous <Arrow /></Link>
+          <Link className="nav-cta" to="/contact" onClick={closeMenu}>Prendre contact <Arrow /></Link>
         </nav>
       </div>
       {location.pathname !== '/' && <div className="header-rule" />}
@@ -143,7 +142,7 @@ function Services() {
   return <main className="inner-page">
     <PageHero eyebrow="PRENDRE SOIN DE SOI" title={<>Votre moment.<br /><em>À votre manière.</em></>} lead="Des massages bien-être et des parenthèses personnalisées, toujours à l’écoute de vos envies." image={false} />
     <section className="all-services section-pad page-width"><div className="services-intro"><SectionIntro eyebrow="LES MASSAGES" title={<>Un soin pensé<br /><em>autour de vous.</em></>} text="Chaque rendez-vous débute par un temps d’échange pour adapter le soin à vos besoins du jour. La durée et les modalités se définissent ensemble."/><div className="service-aside"><BrandMark /><p>Vous hésitez ?<br />Parlons de vos envies et trouvons ensemble le soin qui vous convient.</p><Link className="text-link" to="/contact">Poser une question <Arrow /></Link></div></div><ServiceCards /></section>
-    <section className="service-note-band"><div className="page-width"><span className="eyebrow eyebrow-gold">UNE PETITE NOTE</span><p>Les massages proposés sont des soins de bien-être et de détente. Ils ne remplacent pas un suivi ou un avis médical.</p><ButtonLink to="/contact" light>Demander un rendez-vous</ButtonLink></div></section>
+    <section className="service-note-band"><div className="page-width"><span className="eyebrow eyebrow-gold">UNE PETITE NOTE</span><p>Les massages proposés sont des soins de bien-être et de détente. Ils ne remplacent pas un suivi ou un avis médical.</p><ButtonLink to="/contact" light>Prendre contact</ButtonLink></div></section>
     <ContactBanner />
   </main>;
 }

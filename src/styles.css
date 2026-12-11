@@ -36,3 +36,13 @@
 @keyframes markFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 @media(max-width:700px){.site-header{background:rgba(21,40,61,.98)}.main-nav>a:not(.nav-cta){padding:16px 14px;width:100%;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12);font-family:var(--serif);font-size:28px}.main-nav>a:not(.nav-cta):hover{transform:none}.main-nav>a:not(.nav-cta).active{background:rgba(214,187,139,.16);color:var(--gold-light);border-color:rgba(214,187,139,.4)}.nav-cta{margin-top:27px;padding:15px 18px;width:auto}}
 @media(prefers-reduced-motion:reduce){.animate-in{opacity:1;transform:none;transition:none;will-change:auto}.welcome-art.animate-in.is-visible .welcome-image,.about-image-wrap.animate-in.is-visible .about-image,.journal-feature.animate-in.is-visible .journal-photo-inner,.service-sun .brand-mark,.welcome-caption .brand-mark,.journal-stamp .brand-mark,.contact-mini-note .brand-mark{animation:none}}
+
+/* Boutons arrondis, halo blanc au survol et zoom doux des cartes massage */
+.button,.nav-cta,.main-nav>a:not(.nav-cta){border-radius:999px}
+.button,.nav-cta{transition:background .28s ease,color .28s ease,border-color .28s ease,box-shadow .35s ease,transform .35s ease}
+.button:hover,.nav-cta:hover{box-shadow:0 0 0 1px rgba(255,255,255,.92),0 0 17px 5px rgba(255,255,255,.52),0 0 36px 11px rgba(255,255,255,.22);transform:translateY(-1px)}
+.button:focus-visible,.nav-cta:focus-visible,.main-nav>a:not(.nav-cta):focus-visible{outline:2px solid #fff;outline-offset:3px;box-shadow:0 0 18px 5px rgba(255,255,255,.5)}
+.service-card{transition:transform .55s cubic-bezier(.2,.75,.22,1),box-shadow .55s cubic-bezier(.2,.75,.22,1)}
+.service-card:hover,.service-card.animate-in.is-visible:hover{transform:translateY(-6px) scale(1.025);box-shadow:0 20px 38px rgba(32,47,61,.14)}
+@media(max-width:700px){.service-card:hover,.service-card.animate-in.is-visible:hover{transform:translateY(-2px) scale(1.01)}}
+@media(prefers-reduced-motion:reduce){.button,.nav-cta,.service-card{transition:none}}
